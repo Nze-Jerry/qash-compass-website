@@ -1,0 +1,37 @@
+{
+  "site": {
+    "name": "Qash Compass",
+    "base_url": "https://qash-compass.pages.dev",
+    "asset_version": "2026-11-22a",
+    "block_indexing": false
+  },
+  "publisher": {
+    "name": "Vantage Data Media",
+    "copyright": "© 2026 Jerry Patrick. All rights reserved.",
+    "email": "vantagedatamedia@gmail.com"
+  },
+  "windows": {
+    "public_version": "3.3.0",
+    "public_status": "Available in the Microsoft Store",
+    "preview_version": "3.4.0",
+    "preview_status": "Private Microsoft Store package flight, awaiting certification. Not publicly released yet.",
+    "store_web_url": "",
+    "store_app_link": "ms-windows-store://pdp/?PFN=VantageDataMedia.QashCompass_b71eyvwx2aw9p",
+    "requirements": "Windows 10 (version 1809 or later) or Windows 11, 64-bit",
+    "preview_short": "in a private Microsoft Store package flight, not publicly released yet"
+  },
+  "android": {
+    "version": "1.1.0",
+    "status": "In testing. Not yet available on Google Play.",
+    "play_url": "",
+    "short": "in testing, not yet on Google Play"
+  },
+  "pricing": {
+    "evaluation": "12 saved financial records or 72 hours after your first saved record, whichever comes first",
+    "offline_days": "14"
+  },
+  "privacy": {
+    "effective_date": "22 November 2026",
+    "last_updated": "22 November 2026"
+  }
+}

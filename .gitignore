@@ -1,0 +1,16 @@
+dist/
+.venv-tools/
+__pycache__/
+*.pyc
+tools/check-report.json
+*.db
+*.db-*
+*.sqlite*
+*.qcbackup
+*.qctransfer
+*.p12
+*.jks
+*.keystore
+*.pem
+.env*
+Thumbs.db
