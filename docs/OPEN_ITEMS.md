@@ -17,7 +17,7 @@ the site; where a fact is missing, the site says less instead.
    description, not legal advice.
 5. **Google Play Data safety** answer for local Wi-Fi sync (whether Google counts it as
    "collected") is still open; the website does not claim either way.
-6. **Cloudflare project name and URL** (`site.base_url`), confirmed after the project is created.
+6. ~~Cloudflare project name and URL~~: done, https://qash-compass.pages.dev (matches `site.base_url`).
 7. **Android screenshots** are from the 1.1.0 (102) test build on an emulator. Replace them with
    captures of the released app when Android is published.
 8. App issues seen while capturing (not changed in the apps): Android Budgets shows an empty box for

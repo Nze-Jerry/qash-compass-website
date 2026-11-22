@@ -19,6 +19,7 @@ backups, receipts, pairing secrets, signing material, credentials or internal re
 | `build.py` | Builds `dist/` (the only folder that is deployed), the sitemap, robots.txt and the search index. |
 | `tools/prepare_images.py` | Makes the web images from the original captures (needs Pillow; run locally). |
 | `tools/check_site.py` | Browser checks of the built site (needs Playwright in `.venv-tools`; uses the installed Edge). |
+| `tools/check_live.py` | Checks the published site (pages, links, images, 404, headers, nothing private served). |
 | `docs/OPEN_ITEMS.md` | Facts still needed from the owner. |
 
 ## Preview locally
@@ -55,7 +56,7 @@ are labelled, and that no private path, email, key, book or backup is in `dist/`
 | Root directory | (empty) |
 | Environment variables | none needed (the build uses the Python in Cloudflare's build image; tested with 3.11 and 3.13) |
 
-Every push to `main` publishes the site. Pushes to other branches create **preview deployments with
+Live site: https://qash-compass.pages.dev/ (project `qash-compass`, connected 22 Nov 2026). Every push to `main` publishes the site; afterwards run `.venv-tools\Scripts\python tools\check_live.py https://qash-compass.pages.dev`. Pushes to other branches create **preview deployments with
 public URLs**: a preview URL or a noindex setting is **not** access protection. Keep drafts that are
 not ready for the public out of this repository, or protect previews with Cloudflare Access.
 
