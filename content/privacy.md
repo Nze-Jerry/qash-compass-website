@@ -24,7 +24,7 @@ Qash Compass is a personal money book made by {{ publisher.name }} ("we", "us").
 
 ## 1. App data stored on your device {#on-device}
 
-Everything you enter is stored on the device where you enter it: income, expenses, wallets, cards, loans, payments, bills, budgets, goals, notes, categories, settings and receipt details.
+Everything you enter is stored on the device where you enter it: income, expenses, wallets (and the wallet kinds you name yourself), cards, loans, payments, bills, budgets, goals, notes, categories, settings and receipt details.
 
 - **Windows, Microsoft Store edition:** in the data folder `%USERPROFILE%\QashCompass`. **Installer edition:** `%LOCALAPPDATA%\QashCompass`. The folder holds your database, stored receipt files, safety copies made before updates, the licence folder (evaluation and purchase status) and an error log. It is protected by your Windows user account; the app does not encrypt the database, so protect your Windows account with a password.
 - **Android:** in the app's private storage, which other apps cannot read. Android's automatic cloud backup is turned off for the app. An optional PIN lock hides the app's screens; it does not encrypt the database. The PIN is stored only as a salted hash and is not included in backups.
@@ -34,7 +34,7 @@ Everything you enter is stored on the device where you enter it: income, expense
 
 - **Windows:** you choose image or PDF files on your computer. The app stores a copy and does not change your file. Receipt text is read on your computer by the text recognition built into Windows; the app does not upload the file.
 - **Android:** to scan a receipt you take a photo with your camera app or choose an image with Android's file chooser; the app receives only that image and does not ask for photo-library or storage permissions for this. The text is read on the phone by Google ML Kit text recognition, which is built into the app; its usage-statistics uploader is switched off in the app. If you choose to keep the photo, a copy is stored in the app's private storage.
-- **Camera permission (Android, <span class="badge badge-preview">Preview</span> 1.1.0):** asked the first time you open the QR code scanner to pair with a computer. The live picture is read on the phone to find the pairing code and is not stored or sent. If you refuse, you can type the code instead. Receipt photos do not need this permission.
+- **Camera permission (Android, <span class="badge badge-preview">Preview</span> from 1.1.0):** asked the first time you open the QR code scanner to pair with a computer. The live picture is read on the phone to find the pairing code and is not stored or sent. If you refuse, you can type the code instead. Receipt photos do not need this permission.
 - On both platforms you review what was read before anything is saved.
 
 ## 3. Backups and files you share {#backups}

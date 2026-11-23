@@ -12,7 +12,8 @@ Qash Compass is one money book with two apps. **Windows {{ windows.public_versio
 | Feature | Windows {{ windows.public_version }} (available) | Windows {{ windows.preview_version }} (preview) | Android {{ android.version }} (in testing) |
 | --- | --- | --- | --- |
 | Income and expense records, splits, refunds, merchant and tags | Yes | Yes | Yes (splits: Windows only) |
-| Wallets: cash, bank, mobile money | Yes | Yes | Yes, plus SACCOs and groups |
+| Wallets: cash, bank, mobile money | Yes | Yes | Yes |
+| More wallet kinds (savings account, e-wallet, SACCO, group / chama savings) and your own custom kinds | No | Yes | Yes |
 | Credit cards with limit, statement and due day | No | Yes | Yes |
 | Loans, repayments and repayment plans | Yes | Yes, plus loans already running | Yes, plus loans already running |
 | Budgets with rollover | Yes | Yes | Yes |
@@ -34,13 +35,13 @@ Every income and expense is a record with a date, amount, category, wallet and o
 
 ## Wallets and credit cards
 
-A wallet is where money is held: cash, a bank account, mobile money, or (on Android) a SACCO or savings group. Each starts with an opening balance on a date, and its balance follows from the records and transfers since. Transfers between wallets are neither income nor spending, and a transfer fee is recorded as an expense.
+A wallet is where money is held: cash, a bank or savings account, mobile money, an e-wallet, a credit card, a SACCO or a group / chama pot, or a kind you name yourself <span class="badge badge-preview">Preview</span>. Each starts with an opening balance on a date, and its balance follows from the records and transfers since. Transfers between wallets are neither income nor spending, and a transfer fee is recorded as an expense.
 
 <span class="badge badge-preview">Preview</span> Credit cards are wallets that hold money you owe. Spending on the card raises what you owe; a payment from your bank lowers it. The card keeps its limit, statement day and due day, and the Dashboard shows "Owed on credit cards" separately from your own money.
 
 ## Loans
 
-Money you borrow or lend is a loan, not income or spending. Repayments lower the outstanding balance. A repayment plan works out each instalment's principal and interest from your lender's figures (or a rate), and **Record instalment** saves the principal as a repayment and the interest as its own expense, once. <span class="badge badge-preview">Preview</span> Loans you already owed before you started using the app can be entered with what is still owed, without disturbing your balances.
+Money you borrow or lend is a loan, not income or spending. Repayments lower the outstanding balance. A repayment plan works out each instalment's principal and interest from your lender's figures (or a rate), and **Record instalment** saves the principal as a repayment and the interest as its own expense, once. <span class="badge badge-preview">Preview</span> Loans you already owed before you started using the app can be entered with what is still owed, without disturbing your balances. The loan form says **Lender** or **Borrower**, and **Money received in** or **Money paid from**, to match what you choose, and offers your wallets' names as names only.
 
 ## Planning: budgets, bills, savings and payday
 

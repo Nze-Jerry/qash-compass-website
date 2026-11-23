@@ -22,6 +22,14 @@ The Microsoft Store edition of Qash Compass for Windows.
 
 > **Preview:** these versions are not publicly released. Windows {{ windows.preview_version }}: {{ windows.preview_status }} Android {{ android.version }}: {{ android.status }}
 
+### Windows 3.4.1 and Android 1.1.1 <span class="badge badge-preview">Preview</span>
+
+- **More wallet kinds on both:** Cash, Bank account, Savings account, Mobile money, E-wallet, Credit card, SACCO and Group / Chama savings.
+- **Your own kinds:** choose **Custom kind…**, name it once (for example "Prepaid card") and pick it again for other wallets. You can correct its spelling later; every wallet of that kind follows and keeps its balance. Wallets saved as "Other" keep working.
+- **Clearer loan form:** **Lender** or **Borrower**, **Amount borrowed** or **Amount lent**, and **Money received in** or **Money paid from** follow your choice at once, and nothing you typed is lost. An existing loan explains that its original money is not moved again.
+- **Suggestions:** the Lender and Borrower box can be searched and offers names you used before and your wallets' names (as names only: choosing one never moves money).
+- **Money borrowed on a credit card** (Windows): the card owes it and the wallet that received it goes up, once.
+
 ### Windows 3.4.0 <span class="badge badge-preview">Preview</span>
 
 - **Works with Qash Compass for Android:** Wi-Fi sync with your paired phone on the same Wi-Fi (pair by scanning a QR code or typing a 10-character code; encrypted, nothing goes through the internet), or a password-protected transfer file you move yourself.

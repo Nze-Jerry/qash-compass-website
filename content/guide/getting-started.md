@@ -25,7 +25,7 @@ When you first install Qash Compass. If you used it before, restore a backup ins
 
 1. Start Qash Compass. Your book is created on first start. <span class="badge badge-preview">Preview</span> In 3.4 a welcome window lets you type an optional name and choose your currency, then **Start my book** (or **Restore a backup instead…**).
 2. Set your currency in **Settings & backup** (3.3) or **Settings** (3.4 preview) if it is not already right. Amounts are always shown with this currency code, for example USD 1,250.00.
-3. Open **Wallets** and choose **+ Add wallet**. Give each place where you keep money a name (for example "Everyday Checking"), a kind (Cash, Bank, Mobile money or Other), its **opening balance** and the **date** of that balance. A **Cash** wallet is created for you; edit its opening balance if you hold cash.
+3. Open **Wallets** and choose **+ Add wallet**. Give each place where you keep money a name (for example "Everyday Checking"), a kind (Cash, Bank, Mobile money or Other), its **opening balance** and the **date** of that balance. A **Cash** wallet is created for you; edit its opening balance if you hold cash. <span class="badge badge-preview">Preview</span> Windows {{ windows.preview_version }} and Android {{ android.version }} offer more kinds (Savings account, E-wallet, Credit card, SACCO, Group / Chama savings) and your own kinds: see [Wallets](/guide/wallets/).
 4. Use **Setup guide** on the Wallets page if you prefer to be walked through this.
 5. Record your first income: on the Dashboard choose **+ Income** (or **+ Add**), fill in the date, amount, category and wallet, and save.
 6. Record an expense the same way with **+ Expense** (shortcut: Ctrl+N).

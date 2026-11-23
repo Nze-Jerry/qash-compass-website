@@ -23,6 +23,8 @@ SETS = {
     'windows-3.3': (ROOT / 'Desktop_Releases' / 'Store_3.3.0_assets-fix' / 'store_screenshots', 683),
     'windows-3.4': (ROOT / 'Store_Assets' / 'Windows' / '3.4.0' / 'Screenshots' / 'original-captures', 683),
     'android-1.1': (ROOT / 'Store_Assets' / 'Android' / '1.1.0' / 'Screenshots' / 'original-captures', 360),
+    'windows-3.4.1-forms': (ROOT / 'Store_Assets' / 'Windows' / '3.4.1' / 'Website-forms' / 'original-captures', 360),
+    'android-1.1.1-forms': (ROOT / 'Store_Assets' / 'Android' / '1.1.1' / 'Website-forms' / 'original-captures', 360),
 }
 
 

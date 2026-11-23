@@ -244,8 +244,11 @@ def main(shots=None):
         # Public and preview versions are labelled.
         page.goto(BASE + '/')
         home = page.inner_text('main')
-        check('home page labels 3.3.0 available, 3.4.0 preview and Android in testing',
-              'Windows 3.3.0' in home and 'Available' in home and 'Preview' in home and 'Android 1.1.0' in home and 'In testing' in home)
+        site = json.loads((Path(__file__).resolve().parent.parent / 'site.json').read_text(encoding='utf-8'))
+        win, pre, android = site['windows']['public_version'], site['windows']['preview_version'], site['android']['version']
+        check(f'home page labels Windows {win} available, {pre} preview and Android {android} in testing',
+              f'Windows {win}' in home and 'Available' in home and f'Windows {pre}' in home and 'Preview' in home
+              and f'Android {android}' in home and 'In testing' in home)
         # Screenshots for the report.
         if shots:
             out = Path(shots)

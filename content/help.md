@@ -19,7 +19,7 @@ Qash Compass for Android {{ android.version }} is in testing and not yet availab
 
 ### What is the "preview" version I see mentioned?
 
-Windows {{ windows.preview_version }} is in a private Microsoft Store package flight, awaiting certification. It is not publicly released yet. Features marked <span class="badge badge-preview">Preview</span> on this site belong to it (and to Android {{ android.version }}). When it is released, the Microsoft Store will update Qash Compass for you and keep your records.
+Windows {{ windows.preview_version }} is {{ windows.preview_short }}. Features marked <span class="badge badge-preview">Preview</span> on this site belong to it (and to Android {{ android.version }}). When it is released, the Microsoft Store will update Qash Compass for you and keep your records.
 
 ### Does updating keep my records?
 

@@ -20,6 +20,7 @@ When you pay with a card and want spending to show in the month you bought thing
 ## Steps on Windows (preview)
 
 1. Open **Wallets**, choose **+ Add wallet**, and choose **Credit card** as the kind.
+   <span class="badge badge-preview">Preview</span> Money borrowed on the card and paid into a wallet (a card cash loan): on Windows {{ windows.preview_version }}, choose **Add loan**, **I borrowed**, then under **Borrowed on one of your credit cards?** choose the card and, under **Money received in**, the wallet. The card owes the amount and the wallet receives it, once; it is not a second loan. On Android, choose the card marked **(draw on this credit card)** as the lender.
 2. Enter what you owed on the opening date, the credit limit, the statement day and either the due day or the number of days after the statement.
 3. Record purchases as expenses with the card as the wallet.
 4. When you pay the card, record a **Transfer** from your bank wallet to the card.

@@ -2,7 +2,7 @@
   "site": {
     "name": "Qash Compass",
     "base_url": "https://qash-compass.pages.dev",
-    "asset_version": "2026-11-22a",
+    "asset_version": "2026-11-23a",
     "block_indexing": false
   },
   "publisher": {
@@ -13,15 +13,15 @@
   "windows": {
     "public_version": "3.3.0",
     "public_status": "Available in the Microsoft Store",
-    "preview_version": "3.4.0",
-    "preview_status": "Private Microsoft Store package flight, awaiting certification. Not publicly released yet.",
+    "preview_version": "3.4.1",
+    "preview_status": "The next update, being tested for the Microsoft Store. Not publicly released yet.",
     "store_web_url": "",
     "store_app_link": "ms-windows-store://pdp/?PFN=VantageDataMedia.QashCompass_b71eyvwx2aw9p",
     "requirements": "Windows 10 (version 1809 or later) or Windows 11, 64-bit",
-    "preview_short": "in a private Microsoft Store package flight, not publicly released yet"
+    "preview_short": "the next update, being tested for the Microsoft Store, not publicly released yet"
   },
   "android": {
-    "version": "1.1.0",
+    "version": "1.1.1",
     "status": "In testing. Not yet available on Google Play.",
     "play_url": "",
     "short": "in testing, not yet on Google Play"
@@ -32,6 +32,6 @@
   },
   "privacy": {
     "effective_date": "22 November 2026",
-    "last_updated": "22 November 2026"
+    "last_updated": "23 November 2026"
   }
 }
