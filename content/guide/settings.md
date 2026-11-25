@@ -17,9 +17,9 @@ When you start, when you move to another country or currency, or when you want a
 
 ## Steps on Windows
 
-1. Open **Settings & backup** (3.3) or **Settings** (3.4 preview).
+1. Open **Settings**.
 2. **Currency:** pick it from the list (**Choose from the list…**) and choose **Save currency**. Records are not converted.
-3. <span class="badge badge-preview">Preview</span> **Your name** (optional) appears in the title bar, for example "Sam's Qash Compass"; **Save name**.
+3. **Your name** (optional) appears in the title bar, for example "Sam's Qash Compass"; **Save name**.
 4. **Text size:** choose a larger size if you want bigger text across the app.
 5. **About & FAQ** shows the version, credits and answers to common questions. **If the app will not start…** explains what to do and where your data is.
 6. **Check stored documents** confirms that every stored receipt is intact.

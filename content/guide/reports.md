@@ -18,10 +18,10 @@ At the end of a month, before a budget review, or when you need a summary for yo
 ## Steps on Windows
 
 1. Open **Reports**. Choose the **Period** (Day, Week, Month, All time or Custom) and move with **‹ ›**.
-2. Choose a tab: **Summary**, **Spending**, **Income**, **Trends**, **Wallets** (each wallet's movements), **Budget vs actual**, **Compare periods** or **Weekly review**.
+2. Choose a tab: **Summary**, **Spending**, **Income**, **Trends**, **Wallets** (each wallet's movements), **Budget vs actual**, **Compare periods** or **Monthly review**.
 3. Click a figure or a category to see the records behind it.
 4. **Print to PDF** saves the report as a PDF; **Save CSV** saves the figures for a spreadsheet.
-5. <span class="badge badge-preview">Preview</span> In Windows 3.4 the **Monthly review** tab takes the place of the Weekly review tab: the month so far compared with the same days of the month before, with a bar for each day and the spending or income ring. The **Weekly review** moves to the Today &amp; calendar page.
+5. The **Monthly review** tab shows the month so far compared with the same days of the month before, with a bar for each day and the spending or income ring. The **Weekly review** is on the Today &amp; calendar page.
 
 ## Steps on Android
 

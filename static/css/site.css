@@ -167,3 +167,11 @@ tr:last-child td { border-bottom: 0; }
 @media (prefers-reduced-motion: reduce) { * { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
 @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
 @media print { .site-header, .site-footer, .guide-menu, .lightbox { display: none !important; } body { background: #fff; } }
+/* Pictures beside a feature's description: a Windows window and an Android phone side by side. */
+.feature-shots { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 18px; align-items: start; margin: 18px 0 22px; }
+.feature-shots figure, .feature-shot { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 10px; }
+.feature-shot { margin: 18px 0 22px; }
+.feature-shots img, .feature-shot img { display: block; width: 100%; height: auto; border-radius: 8px; }
+.feature-shots figcaption, .feature-shot figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 8px; }
+.card img { display: block; width: 100%; height: auto; border-radius: 8px; }
+@media (max-width: 640px) { .feature-shots { grid-template-columns: 1fr; } .feature-shots .phone { max-width: 240px; } }

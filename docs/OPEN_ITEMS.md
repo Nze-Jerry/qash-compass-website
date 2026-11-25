@@ -1,25 +1,36 @@
 # Open items for the owner (not published)
 
 Facts the website needs that could not be verified from the projects. Nothing here was invented on
-the site; where a fact is missing, the site says less instead.
+the site; where a fact is missing, the site says less instead. Updated 25 November 2026.
 
-1. **Microsoft Store web listing URL** (Partner Center → the product → Product identity → "URL for
-   Windows 10/11", like `https://apps.microsoft.com/detail/9XXXXXXXXXXX`). Until then the download
-   button uses `ms-windows-store://pdp/?PFN=VantageDataMedia.QashCompass_b71eyvwx2aw9p` (verified
-   from the installed Store package), which opens the Store app on Windows only.
-2. **Paid access availability.** The Annual and Lifetime add-ons were unsubmitted at last report.
-   The site does not state prices or promise that buying works today. Check before advertising.
-3. **Publisher details for the privacy policy.** Only "Vantage Data Media" and
+1. ~~Microsoft Store web listing URL~~: done, https://apps.microsoft.com/detail/9PB5BHDLNRMC
+   (product 9PB5BHDLNRMC, publisher Vantage Data Media, package family
+   `VantageDataMedia.QashCompass_b71eyvwx2aw9p`; Microsoft's public catalogue lists package 3.4.1.0,
+   last updated 25 Nov 2026 15:59 UTC).
+2. **Windows add-ons.** Microsoft's public catalogue (US) lists one add-on, the lifetime one, at US$44.99,
+   with the public title "qashcompasswindowslifetime" and the description "...unlock full Pro access...".
+   The annual subscription (`qashcompasswindowsannual`, planned US$19.99/year) does not appear in the
+   public add-on list, so it could not be verified from outside Partner Center. The site lists no prices.
+   Suggested in Partner Center: give the lifetime add-on a readable title ("Lifetime access"), and check
+   that the annual subscription is published and offered in the app.
+3. **Microsoft Store listing privacy URL** is https://nze-jerry.github.io/qash-compass-privacy/, not this
+   site's https://qash-compass.pages.dev/privacy/. Check that both say the same, or point the listing here.
+4. **Publisher details for the privacy policy.** Only "Vantage Data Media" and
    vantagedatamedia@gmail.com are verified. A legal name, postal address, country of
    establishment and governing law are not on the site; some laws require them.
-4. **Privacy policy effective date** is set to the first publication date (22 November 2026 in
-   `site.json`). Confirm, and have the policy reviewed by someone qualified; it is a code-based
-   description, not legal advice.
-5. **Google Play Data safety** answer for local Wi-Fi sync (whether Google counts it as
+5. **Privacy policy effective date** is the first publication date (22 November 2026 in `site.json`);
+   "last updated" is 25 November 2026 (version wording only; no change in how data is handled). Have the
+   policy reviewed by someone qualified; it is a code-based description, not legal advice.
+6. **Google Play Data safety** answer for local Wi-Fi sync (whether Google counts it as
    "collected") is still open; the website does not claim either way.
-6. ~~Cloudflare project name and URL~~: done, https://qash-compass.pages.dev (matches `site.base_url`).
-7. **Android screenshots** are from the 1.1.0 (102) test build on an emulator. Replace them with
-   captures of the released app when Android is published.
-8. App issues seen while capturing (not changed in the apps): Android Budgets shows an empty box for
-   the rollover mark; Android Paid access shows "Purchases are not set up…" twice when no licence
-   key is set; Android Settings shows "Receipt scan diagnostics (testing)".
+7. **Android closed testing link.** No link meant for website visitors exists (closed-test links work only
+   for invited testers), so the site shows no "Join closed testing" button. If you open a test to the
+   public, put its link in `android.join_url` and add the button.
+8. **Android prices** (Google Play: US$19.99/year, US$44.99 lifetime, as set by the owner) are not on the
+   site while Android is in closed testing.
+9. **Screenshots** are from the release code running on a computer, not from Store- or Play-installed
+   copies (see `..\Store_Assets\Windows\3.4.1\Website-screens\NOTES.md` and
+   `..\Store_Assets\Android\1.1.2\Website-screens\NOTES.md`).
+10. App issues seen while capturing (not changed in the apps): Android shows some info and mark glyphs as
+    boxes or plain circles on some fonts; Android "Set up your balances" shows an empty box before
+    "Cash Wallet" on a Galaxy Z Flip5.

@@ -5,9 +5,10 @@ Pillow: py -3 -m pip install pillow). Writes into static/img/; commit the result
 
 Sources (outside this repository, never copied in whole):
   ..\\qash_compass_icon_approved.png                                  the approved app icon
-  ..\\Desktop_Releases\\Store_3.3.0_assets-fix\\store_screenshots\\     Windows 3.3.0 (released)
-  ..\\Store_Assets\\Windows\\3.4.0\\Screenshots\\original-captures\\     Windows 3.4.0 (preview)
-  ..\\Store_Assets\\Android\\1.1.0\\Screenshots\\original-captures\\     Android 1.1.0 (preview)
+  ..\\Store_Assets\\Windows\\3.4.1\\Website-screens\\original-captures\\  Windows 3.4.1 (released)
+  ..\\Store_Assets\\Android\\1.1.2\\Website-screens\\original-captures\\  Android 1.1.2 (closed testing)
+  ..\\Store_Assets\\Windows\\3.4.1\\Website-forms\\original-captures\\   Windows 3.4.1 forms
+  ..\\Store_Assets\\Android\\1.1.1\\Website-forms\\original-captures\\   Android forms (unchanged in 1.1.2)
 Full-size images are lossless WebP (text stays sharp); thumbnails are half size.
 """
 
@@ -20,9 +21,8 @@ ROOT = SITE.parent
 OUT = SITE / 'static' / 'img'
 
 SETS = {
-    'windows-3.3': (ROOT / 'Desktop_Releases' / 'Store_3.3.0_assets-fix' / 'store_screenshots', 683),
-    'windows-3.4': (ROOT / 'Store_Assets' / 'Windows' / '3.4.0' / 'Screenshots' / 'original-captures', 683),
-    'android-1.1': (ROOT / 'Store_Assets' / 'Android' / '1.1.0' / 'Screenshots' / 'original-captures', 360),
+    'windows-3.4.1': (ROOT / 'Store_Assets' / 'Windows' / '3.4.1' / 'Website-screens' / 'original-captures', 683),
+    'android-1.1.2': (ROOT / 'Store_Assets' / 'Android' / '1.1.2' / 'Website-screens' / 'original-captures', 360),
     'windows-3.4.1-forms': (ROOT / 'Store_Assets' / 'Windows' / '3.4.1' / 'Website-forms' / 'original-captures', 360),
     'android-1.1.1-forms': (ROOT / 'Store_Assets' / 'Android' / '1.1.1' / 'Website-forms' / 'original-captures', 360),
 }

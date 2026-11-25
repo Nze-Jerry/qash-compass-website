@@ -5,9 +5,9 @@ nav: guide
 group: Backup and sync
 order: 90
 ---
-# Wi-Fi sync and pairing <span class="badge badge-preview">Preview</span>
+# Wi-Fi sync and pairing
 
-> **Preview:** Wi-Fi sync is in Windows {{ windows.preview_version }} ({{ windows.preview_short }}) and Android {{ android.version }} (in testing). It is not in Windows {{ windows.public_version }}.
+> Wi-Fi sync is in Windows {{ windows.version }} and Android {{ android.version }}. The Android app is in closed testing and not available to the public yet. Windows 3.3.0 does not have it; the Microsoft Store updates it to {{ windows.version }}.
 
 ## What it does
 

@@ -13,7 +13,7 @@ Step-by-step help for every part of Qash Compass. Each guide says what the featu
 <ul id="guide-results" class="search-results" aria-live="polite"></ul>
 </div>
 
-> **Which version is this guide for?** Windows instructions are for **{{ windows.public_version }}** (available) unless marked <span class="badge badge-preview">Preview</span>, which means Windows {{ windows.preview_version }} ({{ windows.preview_short }}). Android instructions are for **Android {{ android.version }}**, which is in testing and not on Google Play yet.
+> **Which version is this guide for?** Windows instructions are for **Windows {{ windows.version }}**, the version in the Microsoft Store. Android instructions are for **Android {{ android.version }}**, which is in closed testing on Google Play and not available to the public yet.
 
 ## Start here
 

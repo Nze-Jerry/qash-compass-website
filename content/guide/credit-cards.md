@@ -5,9 +5,9 @@ nav: guide
 group: Money
 order: 25
 ---
-# Credit cards <span class="badge badge-preview">Preview</span>
+# Credit cards
 
-> **Preview:** credit cards as wallets are in Windows {{ windows.preview_version }} ({{ windows.preview_short }}) and Android {{ android.version }} (in testing). Windows {{ windows.public_version }} does not have them; there, card instalment plans can be kept as loans (see [Loans](/guide/loans/)).
+> Credit cards as wallets are in Windows {{ windows.version }} and in Android {{ android.version }} (closed testing).
 
 ## What it does
 
@@ -17,10 +17,10 @@ A credit card is a wallet that holds money you owe. Buying something with the ca
 
 When you pay with a card and want spending to show in the month you bought things, and the card's debt to show separately from your own money.
 
-## Steps on Windows (preview)
+## Steps on Windows
 
 1. Open **Wallets**, choose **+ Add wallet**, and choose **Credit card** as the kind.
-   <span class="badge badge-preview">Preview</span> Money borrowed on the card and paid into a wallet (a card cash loan): on Windows {{ windows.preview_version }}, choose **Add loan**, **I borrowed**, then under **Borrowed on one of your credit cards?** choose the card and, under **Money received in**, the wallet. The card owes the amount and the wallet receives it, once; it is not a second loan. On Android, choose the card marked **(draw on this credit card)** as the lender.
+   Money borrowed on the card and paid into a wallet (a card cash loan): choose **Add loan**, **I borrowed**, then under **Borrowed on one of your credit cards?** choose the card and, under **Money received in**, the wallet. The card owes the amount and the wallet receives it, once; it is not a second loan. On Android, choose the card marked **(draw on this credit card)** as the lender.
 2. Enter what you owed on the opening date, the credit limit, the statement day and either the due day or the number of days after the statement.
 3. Record purchases as expenses with the card as the wallet.
 4. When you pay the card, record a **Transfer** from your bank wallet to the card.
@@ -43,4 +43,4 @@ Your Everyday Visa owes USD 412.30 on 1 August. In November you spend USD 562.80
 
 ## Windows and Android differences
 
-- Android has **Statement**, **Instalments** and **Cash advance** actions on a card. On Windows {{ windows.preview_version }}, card details are kept and shown, and they travel between devices by transfer file or Wi-Fi sync.
+- Android has **Statement**, **Instalments** and **Cash advance** actions on a card. On Windows, card details are kept and shown, and they travel between devices by transfer file or Wi-Fi sync.

@@ -241,14 +241,22 @@ def main(shots=None):
         text = page.inner_text('main')
         check('privacy page loads directly at /privacy/ with no sign-in, effective date and contact',
               r.status == 200 and 'Effective' in text and 'vantagedatamedia@gmail.com' in text and not page.locator('input[type=password]').count())
-        # Public and preview versions are labelled.
+        # Windows is labelled available with its Store listing; Android is labelled closed testing.
         page.goto(BASE + '/')
         home = page.inner_text('main')
         site = json.loads((Path(__file__).resolve().parent.parent / 'site.json').read_text(encoding='utf-8'))
-        win, pre, android = site['windows']['public_version'], site['windows']['preview_version'], site['android']['version']
-        check(f'home page labels Windows {win} available, {pre} preview and Android {android} in testing',
-              f'Windows {win}' in home and 'Available' in home and f'Windows {pre}' in home and 'Preview' in home
-              and f'Android {android}' in home and 'In testing' in home)
+        win, android = site['windows']['version'], site['android']
+        check(f'home page labels Windows {win} available and "{android["label"]}" ({android["version"]})',
+              f'Windows {win}' in home and 'Available' in home and android['label'] in home
+              and android['version'] in home and 'Preview' not in home)
+        store = site['windows']['store_web_url']
+        check('home page links the Microsoft Store listing', bool(store) and page.locator(f'a[href="{store}"]').count() > 0)
+        # Nothing for Google's reviewers, and no closed-testing button without a link meant for visitors.
+        built = ' '.join(p.read_text(encoding='utf-8', errors='replace') for p in (Path(__file__).resolve().parent.parent / 'dist').rglob('*.html'))
+        check('no page mentions the reviewer pass or review instructions',
+              not re.search(r'reviewer pass|QCR1-|Enter reviewer pass|Google Play review', built, re.I))
+        check('a "Join closed testing" button appears only when android.join_url is set',
+              ('Join closed testing' in built) == bool(android.get('join_url')))
         # Screenshots for the report.
         if shots:
             out = Path(shots)

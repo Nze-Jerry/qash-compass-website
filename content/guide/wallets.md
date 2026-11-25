@@ -9,11 +9,11 @@ order: 20
 
 ## What it does
 
-A wallet is a place where you keep money: cash, a bank account, mobile money, or another account. Each wallet has an opening balance on a date; its balance today is that amount plus the income, minus the expenses, plus and minus the transfers recorded in it since. The totals separate money you can spend from savings and restricted money.
+A wallet is a place where you keep money: cash, a bank or savings account, mobile money, a credit card, a SACCO, or another account. Each wallet has an opening balance on a date; its balance today is that amount plus the income, minus the expenses, plus and minus the transfers recorded in it since. The totals separate money you can spend from savings and restricted money.
 
 A wallet has three separate things: its **name** (your own, such as "Everyday Checking"), its **kind** (what sort of wallet it is), and, if you want, where it is **held at** (the bank or provider). How its balance counts is decided by what the wallet holds (money you own and can use, money you own but can't freely use, or credit you owe), never by its name.
 
-<span class="badge badge-preview">Preview</span> In Windows {{ windows.preview_version }} and Android {{ android.version }} the kinds are the same on both: **Cash**, **Bank account**, **Savings account**, **Mobile money**, **E-wallet**, **Credit card**, **SACCO**, **Group / Chama savings**, and **Custom kind…** for a kind you name yourself.
+Windows {{ windows.version }} and Android {{ android.version }} offer the same kinds: **Cash**, **Bank account**, **Savings account**, **Mobile money**, **E-wallet**, **Credit card**, **SACCO**, **Group / Chama savings**, and **Custom kind…** for a kind you name yourself.
 
 ## When it is useful
 
@@ -27,7 +27,7 @@ Whenever you want to know how much is where, and to check the app against your b
 4. **Balance history** shows how a wallet's balance changed. **Make default** chooses the wallet new records use. **Archive / unarchive** hides a wallet you no longer use; its past records still count.
 5. Use **Opening balances** or **Setup guide** to set up several wallets at once.
 
-### Add your own wallet kind <span class="badge badge-preview">Preview</span>
+### Add your own wallet kind
 
 1. In **+ Add wallet** (or **Edit**), open **Kind** and choose **Custom kind…**.
 2. Type the kind's name under **Name of the new kind**, for example "Prepaid card" (up to 40 characters, any language).
@@ -39,7 +39,7 @@ Whenever you want to know how much is where, and to check the app against your b
 
 1. Open the menu and choose **Wallets and transfers**.
 2. Tap **+ Wallet** to add one, or **Set up** to be guided. Choose the **Kind**; for a bank account or a SACCO you can also choose the kind of account (for example a fixed deposit).
-3. <span class="badge badge-preview">Preview</span> For your own kind, choose **Custom kind…**, then under **Custom kind** tap **+ Add a new kind** and type its name. It is offered again for other wallets. To correct its spelling, open a wallet of that kind and tap **Correct the spelling of this kind…**.
+3. For your own kind, choose **Custom kind…**, then under **Custom kind** tap **+ Add a new kind** and type its name. It is offered again for other wallets. To correct its spelling, open a wallet of that kind and tap **Correct the spelling of this kind…**.
 4. Tap **Transfer** to move money between wallets.
 5. Tap a wallet to see its records, **Edit**, **Reconcile**, **Make default** or archive it.
 
@@ -58,6 +58,6 @@ A travel card you top up yourself can be a wallet named "Travel card" of your ow
 
 ## Windows and Android differences
 
-- Both offer the same kinds and your own kinds in {{ windows.preview_version }} and {{ android.version }} <span class="badge badge-preview">Preview</span>; your own kinds and their corrected spelling travel with Wi-Fi sync, transfer files and backups. Windows {{ windows.public_version }} offers Cash, Bank, Mobile money and Other.
+- Both offer the same kinds and your own kinds; your own kinds and their corrected spelling travel with Wi-Fi sync, transfer files and backups.
 - Android has a **Lenders and institutions** list; Windows keeps the "Held at" institution with each wallet.
-- Credit cards as wallets are in Android and Windows {{ windows.preview_version }} only. See [Credit cards](/guide/credit-cards/).
+- Credit cards are wallets on both. See [Credit cards](/guide/credit-cards/).

@@ -1,6 +1,6 @@
 ---
 title: Help and FAQ
-description: Answers about installing Qash Compass, getting started, backups, restoring, troubleshooting, availability, paid access and support.
+description: Answers about installing Qash Compass for Windows, the Android closed test, working offline, backups, the free evaluation, paid access and support.
 nav: help
 ---
 # Help and FAQ
@@ -11,19 +11,33 @@ Can't find an answer? Email [{{ publisher.email }}](mailto:{{ publisher.email }}
 
 ### Where do I get Qash Compass for Windows?
 
-From the Microsoft Store: open the Store app on your PC and search for **Qash Compass**, or use the [Store link]({{ windows.store_href }}) on a Windows PC. Version {{ windows.public_version }} is available. It needs {{ windows.requirements }}.
+From the Microsoft Store: open the [Qash Compass Store listing]({{ windows.store_href }}), or open the Store app on your PC and search for **Qash Compass**. The current version is {{ windows.version }}. It needs {{ windows.requirements }}.
 
 ### Is there an Android app?
 
-Qash Compass for Android {{ android.version }} is in testing and not yet available on Google Play. This website will link to it when it is released. Please don't install copies of Qash Compass from other sources.
+Android is in closed testing: version {{ android.version }} is being tested on Google Play with invited testers and is not available to the public yet. This website will link to Google Play when it is released. Please don't install copies of Qash Compass from other sources.
 
-### What is the "preview" version I see mentioned?
+### Which Windows version do I have?
 
-Windows {{ windows.preview_version }} is {{ windows.preview_short }}. Features marked <span class="badge badge-preview">Preview</span> on this site belong to it (and to Android {{ android.version }}). When it is released, the Microsoft Store will update Qash Compass for you and keep your records.
+The version is shown at the bottom of the sidebar (for example "Version {{ windows.version }}"). The Microsoft Store updates Qash Compass for you; to check now, open the Store's **Downloads** (or **Library**) and choose **Get updates**.
 
 ### Does updating keep my records?
 
 Yes. Your records are in a data folder that updates do not replace, and before an update changes how data is stored, Qash Compass makes a checked safety copy. Making your own backup before a big update is still a good idea.
+
+## Working offline and the internet {#offline}
+
+### Does Qash Compass work without the internet?
+
+Yes. Recording, editing, budgets, bills, loans, reports, receipts, backups and restoring all work offline. Receipt text is read on your own computer or phone.
+
+### Where are my records stored?
+
+On your own device. On Windows (Microsoft Store edition) the book is in `%USERPROFILE%\QashCompass` on your computer. On Android it is in the app's private storage on your phone. There is no Qash Compass account or server, and your records are never sent to us. A copy leaves your device only when you make one: a backup, an export, a transfer file, or Wi-Fi sync with your own paired device.
+
+### When does Qash Compass need the internet?
+
+To install and update the app, and for purchases and licensing: buying paid access, **Restore purchases**, and confirming annual access with the store at least every {{ pricing.offline_days }} days. Lifetime access works offline once confirmed. Wi-Fi sync uses your own local network, not the internet.
 
 ## Getting started {#getting-started}
 
@@ -39,7 +53,7 @@ No. You record your income and spending yourself (or import a CSV file you downl
 
 ### How do I back up?
 
-Windows: **Settings & backup** (3.3) or **Backup & transfer** (3.4 preview), **Create full backup…**. Android: **Backup & transfer**, **Back up this device…**. Keep a copy off the device. See [Backups](/guide/backups/).
+Windows: **Backup & transfer**, **Create full backup…**. Android: **Backup & transfer**, **Back up this device…**. Keep a copy off the device. See [Backups](/guide/backups/).
 
 ### How do I move to a new computer or phone?
 
@@ -51,7 +65,7 @@ It cannot be recovered by anyone, including us: the backup is encrypted with it.
 
 ### Can I use my Windows backup on Android, or the other way round?
 
-Not directly: a backup restores on the same platform. To combine a phone and a computer, use a [transfer file](/guide/transfer-files/) or [Wi-Fi sync](/guide/wifi-sync/) (both preview).
+Not directly: a backup restores on the same platform. To combine a phone and a computer, use a [transfer file](/guide/transfer-files/) or [Wi-Fi sync](/guide/wifi-sync/). Both need the Android app, which is in closed testing.
 
 ## Troubleshooting {#troubleshooting}
 
@@ -79,11 +93,15 @@ Both must be on the same Wi-Fi network, and the phone's Wi-Fi sync screen must b
 
 ### Is Qash Compass free?
 
-Every new installation includes a free evaluation: {{ pricing.evaluation }}. After that, saving new financial records needs annual or lifetime access, bought in the app through the Microsoft Store or Google Play at the prices the store shows for your country. Everything you already recorded stays available: viewing, editing, deleting, reports, exports, backups and restore.
+Every new installation includes a free evaluation: {{ pricing.evaluation }}. No payment details are asked for and nothing is charged when it ends. After that, saving new financial records needs annual access (a yearly subscription) or lifetime access (one payment), bought in the app through the Microsoft Store or Google Play at the prices the store shows for your country.
+
+### What can I still do after the free evaluation?
+
+Everything except saving **new** financial records (income, expenses, transfers, loans, repayments and bills marked as paid). You can still view, edit and delete what you recorded, use reports and PDF or CSV exports, look at receipts, and make and restore backups. Nothing is locked or deleted. When you try to save a new record, the app explains what is needed and keeps what you typed, so you can save it after buying.
 
 ### I bought access. Why does it ask me to reconnect?
 
-Annual access is confirmed with the store at least every {{ pricing.offline_days }} days. Connect to the internet and open **Paid access**, then **Restore purchases**. Lifetime access works offline once confirmed.
+Annual access is confirmed with the store at least every {{ pricing.offline_days }} days. Connect to the internet, open **Paid access** (Windows: **Settings**, **Paid access**), then **Restore purchases**. Lifetime access works offline once confirmed. Until you reconnect, only saving new records waits; everything else keeps working.
 
 ### Does a Windows purchase also unlock Android?
 

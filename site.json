@@ -2,7 +2,7 @@
   "site": {
     "name": "Qash Compass",
     "base_url": "https://qash-compass.pages.dev",
-    "asset_version": "2026-11-23a",
+    "asset_version": "2026-11-25a",
     "block_indexing": false
   },
   "publisher": {
@@ -11,20 +11,18 @@
     "email": "vantagedatamedia@gmail.com"
   },
   "windows": {
-    "public_version": "3.3.0",
-    "public_status": "Available in the Microsoft Store",
-    "preview_version": "3.4.1",
-    "preview_status": "The next update, being tested for the Microsoft Store. Not publicly released yet.",
-    "store_web_url": "",
-    "store_app_link": "ms-windows-store://pdp/?PFN=VantageDataMedia.QashCompass_b71eyvwx2aw9p",
-    "requirements": "Windows 10 (version 1809 or later) or Windows 11, 64-bit",
-    "preview_short": "the next update, being tested for the Microsoft Store, not publicly released yet"
+    "version": "3.4.1",
+    "status": "Available in the Microsoft Store",
+    "store_web_url": "https://apps.microsoft.com/detail/9PB5BHDLNRMC",
+    "store_app_link": "ms-windows-store://pdp/?ProductId=9PB5BHDLNRMC",
+    "requirements": "Windows 10 (version 1809 or later) or Windows 11, 64-bit"
   },
   "android": {
-    "version": "1.1.1",
-    "status": "In testing. Not yet available on Google Play.",
-    "play_url": "",
-    "short": "in testing, not yet on Google Play"
+    "version": "1.1.2",
+    "label": "Android — in closed testing",
+    "status": "In closed testing on Google Play with invited testers. Not available to the public yet.",
+    "short": "in closed testing, not available to the public yet",
+    "join_url": ""
   },
   "pricing": {
     "evaluation": "12 saved financial records or 72 hours after your first saved record, whichever comes first",
@@ -32,6 +30,6 @@
   },
   "privacy": {
     "effective_date": "22 November 2026",
-    "last_updated": "23 November 2026"
+    "last_updated": "25 November 2026"
   }
 }

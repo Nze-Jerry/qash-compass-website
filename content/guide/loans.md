@@ -17,7 +17,7 @@ A bank or credit union loan, a card instalment plan, money a friend lent you, or
 
 ## Steps on Windows
 
-<span class="badge badge-preview">Preview</span> These steps are for Windows {{ windows.preview_version }}. The form's labels follow your choices at once, and anything you typed stays when you change them.
+These steps are for Windows {{ windows.version }}. The form's labels follow your choices at once, and anything you typed stays when you change them.
 
 ### Record new borrowing
 
@@ -73,5 +73,5 @@ You also drew USD 1,000.00 on your Visa card into Everyday Checking. Everyday Ch
 ## Windows and Android differences
 
 - Both use the same order of questions and the same arithmetic. Windows sets up interest and instalments in the **Repayment plan** window right after saving; Android asks in the same form.
-- An instalment plan on a credit card is kept on the card on Android. Windows {{ windows.preview_version }} records money drawn on a card (the card owes it once) and shows the card's statements; the card's instalment plan stays on the phone.
+- An instalment plan on a credit card is kept on the card on Android. Windows records money drawn on a card (the card owes it once) and shows the card's statements; the card's instalment plan stays on the phone.
 - Android lists lenders under **Lenders and institutions**; Windows offers the names used before and your wallets' names.

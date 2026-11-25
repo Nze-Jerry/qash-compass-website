@@ -9,7 +9,7 @@ nav: privacy
 
 Qash Compass is a personal money book made by {{ publisher.name }} ("we", "us"). This policy explains what happens to your information when you use the Qash Compass apps and this website.
 
-**Versions.** Windows {{ windows.public_version }} is publicly available in the Microsoft Store. Sections marked <span class="badge badge-preview">Preview</span> describe Windows {{ windows.preview_version }} ({{ windows.preview_short }}) and Android {{ android.version }} ({{ android.short }}); they apply to those versions when you use them. Windows comes in two editions: the **Microsoft Store edition**, with a free evaluation and paid access, and an earlier **installer edition**, provided directly, with no purchases or licence checks.
+**Versions.** This policy covers Windows {{ windows.version }}, available in the Microsoft Store, and Android {{ android.version }}, {{ android.short }}. Windows comes in two editions: the **Microsoft Store edition**, with a free evaluation and paid access, and an earlier **installer edition**, provided directly, with no purchases or licence checks.
 
 <div class="ledger">
 <p><strong>In short</strong></p>
@@ -17,7 +17,7 @@ Qash Compass is a personal money book made by {{ publisher.name }} ("we", "us").
 <li>Your records and receipts are stored on your own device. The apps do not upload them to us or to anyone else.</li>
 <li>There is no Qash Compass account, no advertising, and no analytics or tracking software in the apps or on this website.</li>
 <li>Files leave your device when you choose: a backup, a report or a transfer file saved where you decide.</li>
-<li>Optional Wi-Fi sync (preview) connects your own paired phone and computer directly on your local network.</li>
+<li>Optional Wi-Fi sync connects your own paired phone and computer directly on your local network.</li>
 <li>Buying and checking paid access goes through the Microsoft Store or Google Play and needs the internet. We never see your payment card details.</li>
 </ul>
 </div>
@@ -34,7 +34,7 @@ Everything you enter is stored on the device where you enter it: income, expense
 
 - **Windows:** you choose image or PDF files on your computer. The app stores a copy and does not change your file. Receipt text is read on your computer by the text recognition built into Windows; the app does not upload the file.
 - **Android:** to scan a receipt you take a photo with your camera app or choose an image with Android's file chooser; the app receives only that image and does not ask for photo-library or storage permissions for this. The text is read on the phone by Google ML Kit text recognition, which is built into the app; its usage-statistics uploader is switched off in the app. If you choose to keep the photo, a copy is stored in the app's private storage.
-- **Camera permission (Android, <span class="badge badge-preview">Preview</span> from 1.1.0):** asked the first time you open the QR code scanner to pair with a computer. The live picture is read on the phone to find the pairing code and is not stored or sent. If you refuse, you can type the code instead. Receipt photos do not need this permission.
+- **Camera permission (Android):** asked the first time you open the QR code scanner to pair with a computer. The live picture is read on the phone to find the pairing code and is not stored or sent. If you refuse, you can type the code instead. Receipt photos do not need this permission.
 - On both platforms you review what was read before anything is saved.
 
 ## 3. Backups and files you share {#backups}
@@ -44,12 +44,12 @@ The apps never create a copy outside your device on their own. Each of these hap
 - **Backups.** Android backups are encrypted with a password you choose (AES-256-GCM, key derived by PBKDF2-SHA256) and can include kept receipt photos. Windows backups include your records, settings and stored receipt files; you choose whether to protect each with a password. **A Windows backup without a password is not encrypted**: anyone who can open the file can read it. We recommend a password for any backup that leaves your computer. We cannot open your encrypted backups or recover a forgotten password.
 - **Reports and exports.** Windows can save reports as PDF or CSV files; these are not encrypted.
 - **Imports.** Windows can read a CSV file you choose and add its rows; the file stays on your computer.
-- **Transfer files** <span class="badge badge-preview">Preview</span>: a password-protected file (AES-256-GCM) holding the records, receipt photos and documents of the book it came from, which you move yourself between your phone and computer. App settings such as the app lock are never included.
+- **Transfer files**: a password-protected file (AES-256-GCM) holding the records, receipt photos and documents of the book it came from, which you move yourself between your phone and computer. App settings such as the app lock are never included.
 - **Your choice of storage.** If you save a file to a cloud folder or app, that service stores it under its own terms.
 
-## 4. Optional local Wi-Fi discovery, pairing and sync <span class="badge badge-preview">Preview</span> {#wifi}
+## 4. Optional local Wi-Fi discovery, pairing and sync {#wifi}
 
-Wi-Fi sync is in Windows {{ windows.preview_version }} and Android {{ android.version }} only. It is optional and runs only when you start it.
+Wi-Fi sync is in Windows {{ windows.version }} and Android {{ android.version }}. It is optional and runs only when you start it.
 
 - **Discovery.** The phone waits for the computer only while its Wi-Fi sync screen is open, and accepts connections only from local network addresses. To find the phone, the computer briefly tries the addresses of its own local network on one port. There is no broadcast to other networks, no server and no account. The computer connects out to the phone; it does not listen for connections, so Windows Firewall is not asked to allow anything.
 - **Pairing.** You scan a QR code shown by the computer, or type a 10-character code. The code works once and for 5 minutes. The QR code holds only that one-time code and the computer's name: no records, no address and no lasting key. After pairing, the phone creates a random key that both devices keep, and every sync is encrypted (TLS) with it.

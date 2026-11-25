@@ -62,13 +62,12 @@ not ready for the public out of this repository, or protect previews with Cloudf
 
 ## Updating with a new app release
 
-1. **Release status** (`site.json`): `windows.public_version`, `public_status`, `preview_version`,
-   `preview_status`, `preview_short`; `android.version`, `status`, `short`, `play_url`. When the
-   Microsoft Store web listing is known, put it in `windows.store_web_url` (until then the button
-   uses the Store app's own link, `store_app_link`, which works on Windows only).
-   When a preview becomes public, also move its notes in `content/whats-new.md` from "Preview
-   announcements" to "Released", and remove the Preview badges from the guides and features
-   that are now public.
+1. **Release status** (`site.json`): `windows.version`, `status`, `store_web_url` (the Store listing,
+   https://apps.microsoft.com/detail/9PB5BHDLNRMC); `android.version`, `label`, `status`, `short`, and
+   `join_url` (a closed-testing link meant for the public; leave it empty otherwise, and no button is
+   shown). Never put Google Play review instructions or a reviewer pass on this site.
+   When Android is released, add its Google Play link, change the labels, and remove the closed-testing
+   wording from the guides, features and what's new.
 2. **Guides** (`content/guide/*.md`): each has the same sections. Use the app's exact screen
    names and button labels, and keep Windows and Android steps separate.
 3. **Screenshots:** capture the app with invented sample data (never real records), put the

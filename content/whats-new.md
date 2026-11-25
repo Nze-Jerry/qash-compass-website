@@ -1,48 +1,51 @@
 ---
 title: What's new
-description: Release notes for Qash Compass, with released versions separated from preview announcements.
+description: Release notes for Qash Compass. Windows 3.4.1 is in the Microsoft Store; Android 1.1.2 is in closed testing on Google Play.
 nav: whats-new
 ---
 # What's new
 
-Released versions are listed first. Preview announcements describe versions that are not publicly released yet; they can still change.
+Released Windows versions come first. Android is in closed testing: its notes describe the version invited testers have, which can still change before it is released.
 
-## Released {#released}
+## Windows {#windows}
 
-### Windows 3.3.0 <span class="badge badge-available">Available</span>
+### Windows 3.4.1 <span class="badge badge-available">Available</span>
 
-The Microsoft Store edition of Qash Compass for Windows.
+The current version in the Microsoft Store. If you have 3.3.0, the Store updates it for you; your records are kept, and a checked safety copy of your book is made before it is upgraded.
 
-- Available from the Microsoft Store, with Store updates.
-- A free evaluation: {{ pricing.evaluation }}. After that, annual or lifetime access through the Microsoft Store; your records, reports, exports and backups always stay available.
-- On first start, the Store edition offers to copy the book from the earlier installer edition on the same computer (records, settings and receipts). The copy is checked before it is used, and the original is not changed.
-- Includes the features of earlier versions: loans and card instalment plans with repayment plans, receipts read on your computer with frames, budgets, bills, savings goals and until payday, Today's Compass and the calendar, reports with PDF and CSV export, full backups with an optional password, and importing a backup from the earlier Android test version.
+**New in 3.4.1**
 
-## Preview announcements {#preview}
-
-> **Preview:** these versions are not publicly released. Windows {{ windows.preview_version }}: {{ windows.preview_status }} Android {{ android.version }}: {{ android.status }}
-
-### Windows 3.4.1 and Android 1.1.1 <span class="badge badge-preview">Preview</span>
-
-- **More wallet kinds on both:** Cash, Bank account, Savings account, Mobile money, E-wallet, Credit card, SACCO and Group / Chama savings.
-- **Your own kinds:** choose **Custom kind…**, name it once (for example "Prepaid card") and pick it again for other wallets. You can correct its spelling later; every wallet of that kind follows and keeps its balance. Wallets saved as "Other" keep working.
+- **More wallet kinds:** Cash, Bank account, Savings account, Mobile money, E-wallet, Credit card, SACCO and Group / Chama savings, the same as on Android.
+- **Your own kinds:** choose **Custom kind…**, name it once (for example "Prepaid card") and pick it again for other wallets. You can correct its spelling later (**Wallets**, **Kinds…**); every wallet of that kind follows and keeps its balance. Wallets saved as "Other" keep working.
 - **Clearer loan form:** **Lender** or **Borrower**, **Amount borrowed** or **Amount lent**, and **Money received in** or **Money paid from** follow your choice at once, and nothing you typed is lost. An existing loan explains that its original money is not moved again.
-- **Suggestions:** the Lender and Borrower box can be searched and offers names you used before and your wallets' names (as names only: choosing one never moves money).
-- **Money borrowed on a credit card** (Windows): the card owes it and the wallet that received it goes up, once.
+- **Suggestions:** the Lender box can be searched and offers names you used before and your wallets' names (as names only: choosing one never moves money).
+- **Money borrowed on a credit card:** the card owes it and the wallet that received it goes up, once.
+- A faster Dashboard on large books.
 
-### Windows 3.4.0 <span class="badge badge-preview">Preview</span>
+**Also new since 3.3.0 (the 3.4 changes)**
 
-- **Works with Qash Compass for Android:** Wi-Fi sync with your paired phone on the same Wi-Fi (pair by scanning a QR code or typing a 10-character code; encrypted, nothing goes through the internet), or a password-protected transfer file you move yourself.
-- **New Dashboard:** balance line or cash-flow bars, a Spending/Income ring with category blocks that scroll on their own, and the page keeps its place when you switch.
+- **Works with Qash Compass for Android:** Wi-Fi sync with your paired phone on the same Wi-Fi (pair by scanning a QR code or typing a 10-character code; encrypted, nothing goes through the internet), or a password-protected transfer file you move yourself. The Android app is in closed testing.
+- **New Dashboard:** a balance line or cash-flow bars, and a Spending/Income ring by category.
 - **Today & calendar:** overdue items and the next 30 days of bills, loan instalments, tasks and plans; pick a day to see what is scheduled and what was recorded.
 - **Reports:** a Monthly review with charts and comparisons; the Weekly review moves to Today & calendar.
 - **Money:** credit cards as wallets with their details, loans already running, lender and "Held at" suggestions.
 - **Receipts:** the shop goes into Merchant, totals are told apart from subtotals and tax, and when no currency is printed your book's currency is used and shown so you can change it.
 - **Easier start:** a welcome for new books with an optional name and your currency; suggested names for backup and transfer files; faster page changes.
 
-### Android 1.1.0 <span class="badge badge-testing">In testing</span>
+### Windows 3.3.0
 
-- **Works with Qash Compass for Windows:** Wi-Fi sync with your paired computer (scan its QR code with the live scanner or type a 10-character code), or a transfer file.
-- **New:** budgets, a Merchant field, loans already running, full card details, clearer charts and Today's Compass.
-- **Better receipt reading:** totals, merchant and your book's currency.
-- Android is not yet available on Google Play. This page will say when it is.
+The first Microsoft Store edition of Qash Compass for Windows: Store updates, the free evaluation ({{ pricing.evaluation }}) followed by annual or lifetime access through the Microsoft Store, and copying the book from the earlier installer edition on the same computer. It included loans and card instalment plans with repayment plans, receipts read on the computer, budgets, bills, savings goals and until payday, Today's Compass and the calendar, reports with PDF and CSV export, and full backups with an optional password.
+
+## {{ android.label }} {#android}
+
+> **Closed testing:** Android {{ android.version }} is being tested on Google Play with invited testers. It is not available to the public yet, and this page will say when it is.
+
+### Android {{ android.version }} <span class="badge badge-testing">Closed testing</span>
+
+The version in closed testing includes:
+
+- **Works with Qash Compass for Windows {{ windows.version }}:** Wi-Fi sync with your paired computer (scan its QR code with the live scanner or type a 10-character code), or a transfer file.
+- **The same wallet kinds as Windows**, your own kinds with **Custom kind…**, and the clearer loan form with name suggestions.
+- Budgets, a Merchant field, loans already running, full credit card details, Today's Compass and clearer charts.
+- **Receipt reading on the phone:** totals, merchant and your book's currency.
+- The free evaluation, then annual or lifetime access through Google Play.

@@ -39,7 +39,7 @@ A receipt from Maple & Mint Grocers shows "TOTAL USD 44.05", a subtotal of 42.99
 - **Always check the figures.** Faded, crumpled or unusual receipts can be misread. If several totals are printed and they disagree, you are asked to choose.
 - **Windows needs a language pack** for text reading (English is usually installed). Without one, receipts are still stored and shown; only reading is unavailable.
 - **The category is yours to choose.** The shop name is not used to guess it.
-- <span class="badge badge-preview">Preview</span> When no currency is printed, your book's currency is used and the review says so ("Using your book's currency"), so you can change it. A different printed currency is highlighted and never converted.
+- When no currency is printed, your book's currency is used and the review says so ("Using your book's currency"), so you can change it. A different printed currency is highlighted and never converted.
 
 ## Windows and Android differences
 

@@ -17,8 +17,8 @@ Regularly, and always before moving to a new computer or phone, before reinstall
 
 ## Steps on Windows
 
-1. Open **Settings & backup** (3.3) or **Backup & transfer** (3.4 preview).
-2. Choose **Create full backup…**, choose where to save it, and optionally type a password. <span class="badge badge-preview">Preview</span> In 3.4 a file name with the date and time is suggested.
+1. Open **Backup & transfer**.
+2. Choose **Create full backup…**, choose where to save it, and optionally type a password. A file name with the date and time is suggested.
 3. To restore, choose **Restore a backup…**, pick the file and type its password if it has one. You see what the backup contains before anything is replaced.
 
 ## Steps on Android
@@ -29,7 +29,7 @@ Regularly, and always before moving to a new computer or phone, before reinstall
 
 ## Example
 
-Before buying a new laptop, create a full backup with a password on a USB drive. On the new laptop, install Qash Compass from the Microsoft Store, open it, choose **Restore a backup…** (on a new 3.4 book also **Restore a backup instead…** in the welcome), and your records, receipts and settings are back.
+Before buying a new laptop, create a full backup with a password on a USB drive. On the new laptop, install Qash Compass from the Microsoft Store, open it, choose **Restore a backup…** (on a new book also **Restore a backup instead…** in the welcome), and your records, receipts and settings are back.
 
 ## Common mistakes and limitations
 
