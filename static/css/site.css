@@ -175,3 +175,6 @@ tr:last-child td { border-bottom: 0; }
 .feature-shots figcaption, .feature-shot figcaption { font-size: 0.9rem; color: var(--muted); margin-top: 8px; }
 .card img { display: block; width: 100%; height: auto; border-radius: 8px; }
 @media (max-width: 640px) { .feature-shots { grid-template-columns: 1fr; } .feature-shots .phone { max-width: 240px; } }
+.shot-tag { display: inline-block; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.02em; padding: 2px 9px; margin: 0 4px 4px 0; border-radius: 999px; background: var(--mint-2); color: var(--green-2); }
+.badge-wrap { white-space: normal; }
+main code { overflow-wrap: anywhere; }

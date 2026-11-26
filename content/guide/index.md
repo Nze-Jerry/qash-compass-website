@@ -48,4 +48,4 @@ Step-by-step help for every part of Qash Compass. Each guide says what the featu
 ## Settings and access
 
 - [Settings](/guide/settings/): currency, your name, display and privacy options.
-- [Paid access](/guide/paid-access/): the free evaluation, annual and lifetime access, restoring purchases.
+- [Paid access](/guide/paid-access/): the free evaluation, Annual access and Lifetime access, restoring purchases.

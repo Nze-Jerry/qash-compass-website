@@ -46,7 +46,7 @@ Qash Compass is for people who want a clear, private record of their own money: 
 <div class="ledger">
 <p><strong>Where your records are stored.</strong> On Windows, in your user folder on your computer (<code>%USERPROFILE%\QashCompass</code>). On Android, in the app's private storage on your phone. There is no Qash Compass account, no bank connection, no adverts and no analytics, and your records are never sent to us.</p>
 <p><strong>What works offline.</strong> Recording, editing, budgets, bills, loans, reports, receipts (the text is read on your device), backups and restoring all work without an internet connection.</p>
-<p><strong>When the internet is needed.</strong> Only to install and update the app, and for purchases and licensing: buying or restoring paid access goes through the Microsoft Store or Google Play, and annual access is confirmed with the store at least every {{ pricing.offline_days }} days. Lifetime access works offline once confirmed. The stores handle payment; Qash Compass never sees your card details.</p>
+<p><strong>When the internet is needed.</strong> Only to install and update the app, and for purchases and licensing: buying or restoring paid access goes through the Microsoft Store or Google Play, and Annual access is checked online with the store at least every {{ pricing.offline_days }} days to keep saving new records. Lifetime access works offline indefinitely once confirmed. The stores handle payment; Qash Compass never sees your card details.</p>
 <p><strong>Files leave your device only when you choose.</strong> A backup, a report or a transfer file is saved where you pick. Optional Wi-Fi sync connects your own paired phone and computer directly on your Wi-Fi, encrypted; nothing goes through the internet or through us.</p>
 <p>Read the full <a href="/privacy/">privacy policy</a>.</p>
 </div>
@@ -55,14 +55,27 @@ Qash Compass is for people who want a clear, private record of their own money: 
 
 Every new installation starts with a free evaluation: {{ pricing.evaluation }}. No payment details are asked for and nothing is charged when it ends.
 
-After the evaluation, **saving new financial records** (income, expenses, transfers, loans and repayments) needs annual access (a yearly subscription) or lifetime access (one payment), bought in the app through the store. **Everything else keeps working without paying:** viewing, editing and deleting what you recorded, reports, PDF and CSV exports, receipts, backups and restoring. Nothing you recorded is ever locked or deleted. Prices are shown in the app by the store for your country. See [Paid access](/guide/paid-access/).
+After the evaluation, **saving new financial records** (income, expenses, transfers, loans and repayments) needs Annual access or Lifetime access, bought in the app (**Settings**, **Paid access**). **Everything else keeps working without paying:** viewing, editing and deleting what you recorded, reports, PDF and CSV exports, receipts, backups and restoring. Nothing you recorded is ever locked or deleted.
+
+<div class="cards">
+<div class="card"><p><span class="badge badge-available badge-wrap">Available on Windows {{ windows.version }}</span></p><h3>Annual access</h3><p>A yearly subscription through the Microsoft Store. It renews each year until you cancel it in your Microsoft account. Needs an online check with the Microsoft Store at least every {{ pricing.offline_days }} days to keep saving new records.</p></div>
+<div class="card"><p><span class="badge badge-available badge-wrap">Available on Windows {{ windows.version }}</span></p><h3>Lifetime access</h3><p>A one-time purchase through the Microsoft Store. No renewal. Once bought and confirmed, it works offline indefinitely.</p></div>
+</div>
+
+The app shows the price for your country before you buy; this website does not list prices. Both unlock the same features.
+
+- **Lifetime access** works offline indefinitely after it is bought and confirmed.
+- **Annual access** needs an online Microsoft Store check at least every {{ pricing.offline_days }} days to keep saving **new** records. After {{ pricing.offline_days }} days without one, the app asks you to reconnect before saving a new record.
+- **Whatever happens**, your existing records, receipts, reports, exports and backups stay available, even if you can't reconnect. A failed or offline check never ends access you have.
+
+On Android (in closed testing), the same two choices are bought through Google Play. See [Paid access](/guide/paid-access/).
 
 ## A closer look
 
 <div class="cards">
-<div class="card"><a href="/img/windows-3.4.1/08-receipts.webp"><img src="/img/windows-3.4.1/08-receipts-small.webp" width="683" height="384" loading="lazy" alt="Windows 3.4.1 Receipts page: a sample grocery receipt beside the shop, date and total read from it on the computer, each with the line it was read from."></a><p class="small">Receipts read on the computer (Windows {{ windows.version }}).</p></div>
-<div class="card"><a href="/img/windows-3.4.1/06-today-and-calendar.webp"><img src="/img/windows-3.4.1/06-today-and-calendar-small.webp" width="683" height="384" loading="lazy" alt="Windows 3.4.1 Today and calendar page: overdue items and the next 30 days of bills, tasks and plans beside a November calendar, sample data."></a><p class="small">Today &amp; calendar (Windows {{ windows.version }}).</p></div>
-<div class="card"><a href="/img/windows-3.4.1/03-wallets.webp"><img src="/img/windows-3.4.1/03-wallets-small.webp" width="683" height="384" loading="lazy" alt="Windows 3.4.1 Wallets page: cash, mobile money, a bank account, a credit card showing what is owed and a savings account, with kinds, opening balances and balances today, sample data."></a><p class="small">Wallets and their kinds (Windows {{ windows.version }}).</p></div>
+<div class="card"><a href="/img/windows-3.4.1/08-receipts.webp"><img src="/img/windows-3.4.1/08-receipts-small.webp" width="683" height="384" loading="lazy" alt="Windows 3.4.1 Receipts page: a sample grocery receipt beside the shop, date and total read from it on the computer, each with the line it was read from."></a><p class="small">Receipts read on the computer (Windows {{ windows.version }}). Sample data.</p></div>
+<div class="card"><a href="/img/windows-3.4.1/06-today-and-calendar.webp"><img src="/img/windows-3.4.1/06-today-and-calendar-small.webp" width="683" height="384" loading="lazy" alt="Windows 3.4.1 Today and calendar page: overdue items and the next 30 days of bills, tasks and plans beside a November calendar, sample data."></a><p class="small">Today &amp; calendar (Windows {{ windows.version }}). Sample data.</p></div>
+<div class="card"><a href="/img/windows-3.4.1/03-wallets.webp"><img src="/img/windows-3.4.1/03-wallets-small.webp" width="683" height="384" loading="lazy" alt="Windows 3.4.1 Wallets page: cash, mobile money, a bank account, a credit card showing what is owed and a savings account, with kinds, opening balances and balances today, sample data."></a><p class="small">Wallets and their kinds (Windows {{ windows.version }}). Sample data.</p></div>
 </div>
 
 <p><a class="btn btn-secondary" href="/screenshots/">See all screenshots, Windows and Android</a></p>

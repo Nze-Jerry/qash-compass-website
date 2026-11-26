@@ -34,7 +34,7 @@ The current version in the Microsoft Store. If you have 3.3.0, the Store updates
 
 ### Windows 3.3.0
 
-The first Microsoft Store edition of Qash Compass for Windows: Store updates, the free evaluation ({{ pricing.evaluation }}) followed by annual or lifetime access through the Microsoft Store, and copying the book from the earlier installer edition on the same computer. It included loans and card instalment plans with repayment plans, receipts read on the computer, budgets, bills, savings goals and until payday, Today's Compass and the calendar, reports with PDF and CSV export, and full backups with an optional password.
+The first Microsoft Store edition of Qash Compass for Windows: Store updates, the free evaluation ({{ pricing.evaluation }}) followed by Annual access or Lifetime access through the Microsoft Store, and copying the book from the earlier installer edition on the same computer. It included loans and card instalment plans with repayment plans, receipts read on the computer, budgets, bills, savings goals and until payday, Today's Compass and the calendar, reports with PDF and CSV export, and full backups with an optional password.
 
 ## {{ android.label }} {#android}
 
@@ -48,4 +48,4 @@ The version in closed testing includes:
 - **The same wallet kinds as Windows**, your own kinds with **Custom kind…**, and the clearer loan form with name suggestions.
 - Budgets, a Merchant field, loans already running, full credit card details, Today's Compass and clearer charts.
 - **Receipt reading on the phone:** totals, merchant and your book's currency.
-- The free evaluation, then annual or lifetime access through Google Play.
+- The free evaluation, then Annual access or Lifetime access through Google Play.

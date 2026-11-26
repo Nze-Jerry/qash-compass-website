@@ -37,7 +37,7 @@ On your own device. On Windows (Microsoft Store edition) the book is in `%USERPR
 
 ### When does Qash Compass need the internet?
 
-To install and update the app, and for purchases and licensing: buying paid access, **Restore purchases**, and confirming annual access with the store at least every {{ pricing.offline_days }} days. Lifetime access works offline once confirmed. Wi-Fi sync uses your own local network, not the internet.
+To install and update the app, and for purchases and licensing: buying paid access, **Restore purchases**, and an online check of Annual access with the store at least every {{ pricing.offline_days }} days to keep saving new records. Lifetime access works offline indefinitely once confirmed. Wi-Fi sync uses your own local network, not the internet.
 
 ## Getting started {#getting-started}
 
@@ -93,7 +93,13 @@ Both must be on the same Wi-Fi network, and the phone's Wi-Fi sync screen must b
 
 ### Is Qash Compass free?
 
-Every new installation includes a free evaluation: {{ pricing.evaluation }}. No payment details are asked for and nothing is charged when it ends. After that, saving new financial records needs annual access (a yearly subscription) or lifetime access (one payment), bought in the app through the Microsoft Store or Google Play at the prices the store shows for your country.
+Every new installation includes a free evaluation: {{ pricing.evaluation }}. No payment details are asked for and nothing is charged when it ends. After that, saving new financial records needs **Annual access** (a yearly subscription that renews until you cancel it) or **Lifetime access** (a one-time purchase), bought in the app. On Windows {{ windows.version }} both are available in the Microsoft Store; on Android (in closed testing) they go through Google Play. The app shows the price for your country.
+
+### What is the difference offline?
+
+- **Lifetime access** works offline indefinitely after it is bought and confirmed.
+- **Annual access** needs an online Microsoft Store check at least every {{ pricing.offline_days }} days to keep saving **new** records. After {{ pricing.offline_days }} days without one, the app asks you to reconnect before saving a new record.
+- **Whatever happens**, your existing records, receipts, reports, exports and backups stay available, even if you can't reconnect. A failed or offline check never ends access you have.
 
 ### What can I still do after the free evaluation?
 
@@ -109,7 +115,7 @@ No. Purchases belong to the store account you used: Microsoft Store purchases un
 
 ### How do I cancel a subscription?
 
-In the app, **Paid access**, **Manage subscription** (your Microsoft account or Google Play). You keep annual access until the end of the period already paid.
+In the app, **Paid access**, **Manage subscription** (your Microsoft account or Google Play). You keep Annual access until the end of the period already paid.
 
 ## Contacting support {#support}
 

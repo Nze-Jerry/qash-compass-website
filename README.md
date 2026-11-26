@@ -38,6 +38,9 @@ py -3.13 -m venv .venv-tools
 .venv-tools\Scripts\python tools\check_site.py --shots %TEMP%\site-shots
 ```
 
+It uses the installed Edge. If Edge will not start headless, set `QASH_CHECK_CHANNEL=chrome` to use
+the installed Google Chrome instead.
+
 It checks every page (status, title, description, one heading, images, console errors), every
 internal link, image and anchor, the 404 page, no horizontal scrolling at seven screen sizes from
 260 to 1366 px and at 200 % text, the phone menu, keyboard use and focus, the enlarged-picture view,

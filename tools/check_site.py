@@ -10,6 +10,7 @@ Prints PASS/FAIL lines and writes report JSON to tools/check-report.json. Exit c
 """
 
 import json
+import os
 import re
 import sys
 import threading
@@ -94,7 +95,7 @@ def main(shots=None):
                    ) and [urlparse(u).path for u in re.findall(r'<loc>([^<]+)</loc>', (DIST / 'sitemap.xml').read_text())]
     report = {'pages': {}}
     with sync_playwright() as p:
-        browser = p.chromium.launch(channel='msedge', headless=True)
+        browser = p.chromium.launch(channel=os.environ.get('QASH_CHECK_CHANNEL', 'msedge'), headless=True)
         ctx = browser.new_context(viewport={'width': 1366, 'height': 900})
         page = ctx.new_page()
         errors = []
@@ -255,6 +256,12 @@ def main(shots=None):
         built = ' '.join(p.read_text(encoding='utf-8', errors='replace') for p in (Path(__file__).resolve().parent.parent / 'dist').rglob('*.html'))
         check('no page mentions the reviewer pass or review instructions',
               not re.search(r'reviewer pass|QCR1-|Enter reviewer pass|Google Play review', built, re.I))
+        page.goto(BASE + '/features/')
+        features = page.inner_text('main')
+        check('home and features show Annual access and Lifetime access for Windows',
+              all(w in text for text in (home, features) for w in ('Annual access', 'Lifetime access')))
+        check('no page advertises Duo', not re.search(r'\bDuo\b', built))
+        check('no page lists an exact price', not re.search(r'(US\$|\$|USD ?)\s?(19\.99|44\.99|59\.99)', built))
         check('a "Join closed testing" button appears only when android.join_url is set',
               ('Join closed testing' in built) == bool(android.get('join_url')))
         # Screenshots for the report.

@@ -1,6 +1,6 @@
 ---
 title: Paid access
-description: How the Qash Compass free evaluation works, what you can still do after it ends, what annual and lifetime access unlock, and when the internet is needed.
+description: How the Qash Compass free evaluation works, what you can still do after it ends, what Annual access and Lifetime access unlock, and when the internet is needed.
 nav: guide
 group: Settings and access
 order: 99
@@ -9,13 +9,24 @@ order: 99
 
 ## What it does
 
-Every new installation starts with a **free evaluation**: {{ pricing.evaluation }}. No payment details are needed and nothing is charged automatically. After the evaluation, saving **new** financial records needs **annual access** (a yearly subscription) or **lifetime access** (one payment), bought in the app through the Microsoft Store (Windows) or Google Play (Android). Both unlock the same features.
+Every new installation starts with a **free evaluation**: {{ pricing.evaluation }}. No payment details are needed and nothing is charged automatically. After the evaluation, saving **new** financial records needs **Annual access** or **Lifetime access**, bought in the app through the Microsoft Store (Windows) or Google Play (Android, in closed testing). Both unlock the same features.
+
+- **Annual access:** a yearly subscription. It renews each year until you cancel it.
+- **Lifetime access:** a one-time purchase, with no renewal.
+
+Both are available for Windows {{ windows.version }}. The app shows the price for your country before you buy.
+
+## Working offline
+
+- **Lifetime access** works offline indefinitely after it is bought and confirmed.
+- **Annual access** needs an online store check at least every {{ pricing.offline_days }} days to keep saving **new** records. After {{ pricing.offline_days }} days without one, the app asks you to reconnect before saving a new record.
+- **Whatever happens**, your existing records, receipts, reports, exports and backups stay available, even if you can't reconnect. A failed or offline check never ends access you have.
 
 ## After the free evaluation
 
 Only saving **new** financial records waits for paid access: income and expenses, transfers, loans, repayments and instalments, and bills or plans marked as paid. When you try, the app says what is needed and keeps the form as you typed it, so you can save it after buying.
 
-Always available, with or without paid access: everything you have recorded (view, edit and delete), reports, PDF and CSV exports, receipts, wallets, budgets and notes, backups, restore and settings. Nothing you recorded is locked or deleted, also if annual access ends.
+Always available, with or without paid access: everything you have recorded (view, edit and delete), reports, PDF and CSV exports, receipts, wallets, budgets and notes, backups, restore and settings. Nothing you recorded is locked or deleted, also if Annual access ends.
 
 ## When it is useful
 
@@ -36,11 +47,11 @@ When the evaluation ends and you want to keep recording.
 
 ## Example
 
-You saved your 12th record during the evaluation. The 13th asks for paid access; the form you were filling in stays open. You buy lifetime access, and the record saves. Months later, offline on a trip, lifetime access keeps working.
+You saved your 12th record during the evaluation. The 13th asks for paid access; the form you were filling in stays open. You buy Lifetime access, and the record saves. Months later, offline on a trip, Lifetime access keeps working.
 
 ## Common mistakes and limitations
 
-- **Buying and restoring need an internet connection.** Lifetime access then works offline. Annual access is confirmed with the store at least every {{ pricing.offline_days }} days; after that the app asks you to reconnect before saving new records (everything else keeps working).
+- **Buying and restoring need an internet connection.** After that, see [Working offline](#working-offline).
 - **Purchases belong to the store account you bought with.** A Microsoft Store purchase does not unlock Android, and a Google Play purchase does not unlock Windows.
 - **Prices** are set in each store and shown in the app in your currency before you buy; this website does not list them.
 - A temporary store or network problem never removes access you already have.
