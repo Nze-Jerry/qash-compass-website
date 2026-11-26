@@ -5,6 +5,7 @@ must not be published (sources, docs, tools) are not served.
     .venv-tools\\Scripts\\python tools\\check_live.py https://qash-compass.pages.dev
 """
 
+import os
 import re
 import sys
 import urllib.error
@@ -52,7 +53,7 @@ def main():
 
     links, images = set(), set()
     with sync_playwright() as p:
-        browser = p.chromium.launch(channel='msedge')
+        browser = p.chromium.launch(channel=os.environ.get('QASH_CHECK_CHANNEL', 'msedge'))
         page = browser.new_page(viewport={'width': 1366, 'height': 900})
         errors = []
         page.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
