@@ -15,13 +15,13 @@ the site; where a fact is missing, the site says less instead. Updated 25 Novemb
    not mentioned on the site (the checker fails if "Duo" or an exact price appears).
    Separate Partner Center task (not done here): the lifetime add-on's public title is
    "qashcompasswindowslifetime" and its description says "Pro access"; "Lifetime access" would match.
-3. **Microsoft Store listing privacy URL** https://nze-jerry.github.io/qash-compass-privacy/ works (HTTP
-   200) but **does not agree** with this site's policy or the current apps. It is dated 16 Nov 2026 and
-   says there is no sync between devices, that the Android app has no internet permission and asks for no
-   camera permission, and names "Settings & backup" on Windows. Windows 3.4.1 and Android 1.1.2 have Wi-Fi
-   sync and transfer files, Android has the internet and camera permissions, and Windows 3.4.1 uses
-   Settings and Backup & transfer. That page is a separate GitHub Pages site and was not changed. Update it
-   to match https://qash-compass.pages.dev/privacy/ (or replace it with a link there) as soon as possible.
+3. ~~Old privacy page~~: **done 26 Nov 2026.** https://qash-compass.pages.dev/privacy/ is the single source
+   of truth (checked against Windows 3.4.1 and Android 1.1.2: local storage, optional local sync, each
+   Android permission and what it is not used for; the camera is also asked for "Take photo" on receipts).
+   The old address https://nze-jerry.github.io/qash-compass-privacy/ (repository
+   Nze-Jerry/qash-compass-privacy) now sends visitors straight to it, with a visible "Read the current
+   Qash Compass privacy policy" link; its outdated text was removed. Owner: put
+   https://qash-compass.pages.dev/privacy/ in Partner Center (and Play Console) when convenient.
 4. **Publisher details for the privacy policy.** Only "Vantage Data Media" and
    vantagedatamedia@gmail.com are verified. A legal name, postal address, country of
    establishment and governing law are not on the site; some laws require them.
